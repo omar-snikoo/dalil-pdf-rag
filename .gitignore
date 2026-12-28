@@ -1,0 +1,21 @@
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+.pytest_cache/
+.coverage
+.DS_Store
+.idea/
+.vscode/
+# Generated outputs and locally supplied data
+output/
+private/
+*.log
+
+# Keep local study documents out of the repository
+*.pdf
